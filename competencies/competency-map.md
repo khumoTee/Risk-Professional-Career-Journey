@@ -2,7 +2,9 @@
 
 [Home](../README.md) | [Career timeline](../career-timeline.md) | [People development](people-development.md)
 
-I started as a novice end user of risk tooling and learned to navigate it. That path now helps me bring others through it.
+I started as a novice end user of workflow management systems in the wealth management segment of the South African financial market. I then became an end user of risk management tooling. The knowledge gathered along the way helps me construct a path, and I now bring others through the journey of interpreting the data communicated by the risk tools used in the organisation.
+
+The map below shows what I gathered on that journey and how it comes together in framework rollout.
 
 ```mermaid
 graph TD
