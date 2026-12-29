@@ -1,4 +1,3 @@
-# KT | Risk and Compliance
 
 Operational risk professional at Absa, based in South Africa, working across risk management operations, governance, control evaluations and risk data insights.
 
