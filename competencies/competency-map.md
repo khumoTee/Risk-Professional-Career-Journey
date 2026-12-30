@@ -15,7 +15,7 @@ graph TD
 
 ## 1. Framework rollout (the most complex competency)
 
-Rolling out a group risk management framework draws on every group below and shows that I can work with a wide range of organisational actors.
+The various levels of rolling out a group risk management framework saw me interact with every group below and shows that I can work with a wide range of organisational actors.
 
 | Actors | What the work involves |
 | --- | --- |
